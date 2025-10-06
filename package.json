@@ -51,15 +51,15 @@
 		"text"
 	],
 	"devDependencies": {
-		"@types/node": "^16.11.10",
-		"ava": "^3.15.0",
-		"c8": "^7.10.0",
-		"color-convert": "^2.0.1",
-		"execa": "^6.0.0",
-		"log-update": "^5.0.0",
+		"@types/node": "^24.7.0",
+		"ava": "^6.4.1",
+		"c8": "^10.1.3",
+		"color-convert": "^3.1.2",
+		"execa": "^9.6.0",
+		"log-update": "^7.0.1",
 		"matcha": "^0.7.0",
-		"tsd": "^0.19.0",
-		"xo": "^0.57.0",
+		"tsd": "^0.33.0",
+		"xo": "^1.2.2",
 		"yoctodelay": "^2.0.0"
 	},
 	"xo": {
